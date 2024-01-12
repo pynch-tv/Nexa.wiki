@@ -3,7 +3,9 @@
 # Installation
 The easiest way to get started is to use the installer. This is found in the [releases](https://github.com/pynch-tv/Nexa/releases). The file is called `PynchNexaSetup-1.2.0.0.exe` (in this case version is `v1.2.0.0`).
 
-### Installation
+**Note**: The installer does not add entries in to the Registry and does not alter any other system settings (like Environment Variables, Path, ...)
+
+### Installer steps
 These are the indivisual installer steps:
 
 ![Screenshot 2024-01-12 215545](https://github.com/pynch-tv/Nexa/assets/4082369/61cc0cd5-5244-450a-8cd0-de28d42a0dc3)
