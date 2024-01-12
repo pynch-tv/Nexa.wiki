@@ -30,4 +30,6 @@ The port is 8080 by default. If you change it later, you need to alter the http 
 
 ![Screenshot 2024-01-12 215735](https://github.com/pynch-tv/Nexa/assets/4082369/d1b291f7-9b44-4a99-af0c-d54be2553bed)
 
+All set, ready to run
+
 ![Screenshot 2024-01-12 215750](https://github.com/pynch-tv/Nexa/assets/4082369/0a9b2950-d30d-47f1-bdd8-bde63ff2c81c)
