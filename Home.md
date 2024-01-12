@@ -24,6 +24,10 @@ Nexa can output Html for human consumption. To make the user experience recogniz
 
 ![Screenshot 2024-01-12 215724](https://github.com/pynch-tv/Nexa/assets/4082369/3b91f200-5da5-4c5a-996b-4190aa4f2163)
 
+The root address is empty by default, but can be replaced with prefix, that will be visible in the root url of the service. So if you make root `/abc` the service root will be `http://<your ip>:8080/abc/v1`.
+
+The port is 8080 by default. If you change it later, you need to alter the http reservations as Administrator. See here.
+
 ![Screenshot 2024-01-12 215735](https://github.com/pynch-tv/Nexa/assets/4082369/d1b291f7-9b44-4a99-af0c-d54be2553bed)
 
 ![Screenshot 2024-01-12 215750](https://github.com/pynch-tv/Nexa/assets/4082369/0a9b2950-d30d-47f1-bdd8-bde63ff2c81c)
