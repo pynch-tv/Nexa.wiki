@@ -35,3 +35,11 @@ The port is 8080 by default. If you change it later, you need to alter the http 
 All set, ready to run
 
 ![Screenshot 2024-01-12 215750](https://github.com/pynch-tv/Nexa/assets/4082369/0a9b2950-d30d-47f1-bdd8-bde63ff2c81c)
+
+## Installed files and locations
+
+Core files are located in the `<Program Files>/Pynch/Nexa` folder.
+
+PlugIns (EVS LinX) is installed in `<ProgramData>/Pynch/Nexa` folder
+
+User settings in `C:\Users\<user>\AppData\Local\Pynch\Nexa`
