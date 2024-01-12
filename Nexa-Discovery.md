@@ -1,0 +1,1 @@
+The Nexa application announces itself using Bonjour (Multicast UDP), using the `service name` from the `Config.ini` file.
