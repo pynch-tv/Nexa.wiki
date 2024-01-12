@@ -1,1 +1,1 @@
-The Nexa application announces itself using Bonjour (Bonjour is installed and started by the installer), using the `service name` from the `Config.ini` file. The Bonjour parameters bring you straight to the `landing page` of the service.
+The Nexa application announces itself using Bonjour (aka ZeroConf) (Bonjour is installed and started by the installer), using the `service name` from the `Config.ini` file. The Bonjour parameters bring you straight to the `landing page` of the service.
