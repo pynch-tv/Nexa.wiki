@@ -1,0 +1,1 @@
+The Nexa configuration can be modified using the Config.ini file. The config.ini file contains the parameters that are set during setup.
