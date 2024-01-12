@@ -5,7 +5,7 @@ The easiest way to get started is to use the installer. This is found in the [re
 
 **Note 1**: The installer does **not** add entries into the Registry and does **not** alter any other system settings (like Environment Variables, Path, ...).
 
-**Note 2**: **No** personal information is logged. **No** cookies are held. 
+**Note 2**: **No** personal information is kept in any way. **No** cookies are used. 
 
 ### Installer steps
 These are the indivisual installer steps:
