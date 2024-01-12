@@ -40,6 +40,6 @@ All set, ready to run
 
 Core files are located in the `<Program Files>/Pynch/Nexa` folder.
 
-PlugIns (EVS LinX) is installed in `<ProgramData>/Pynch/Nexa` folder
+PlugIns (inclusing the EVS LinX libraries) is installed in `<ProgramData>/Pynch/Nexa` folder
 
 User settings in `C:\Users\<user>\AppData\Local\Pynch\Nexa`
