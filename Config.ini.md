@@ -10,4 +10,6 @@ This will open the Config.ini file
 
 See the installer notes on how to set the values.
 
+Every change of the values requires a restart of the Nexa application (or when running as a service, a restart).
+
 Config.ini can be found here: `C:\Users\<user>\AppData\Local\Pynch\Nexa\Config`
