@@ -32,3 +32,7 @@ Open the shortcut on the desktop (or create it) and go to the `Properties` and a
 ![Screenshot 2024-01-12 214911](https://github.com/pynch-tv/Nexa/assets/4082369/53846dea-a23e-4eb5-9e5e-88bed39bd823)
 
 Hopefully Nexa will be binding to the right ip address able to discover the servers.
+
+# Clip not found
+
+EVS clip id's can get very funky: `4v#45{` - not very web friendly as part of the Url. So don't forget to `url encode` the arguments. The given example becomes `4v%2345%7B`
