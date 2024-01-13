@@ -3,9 +3,11 @@
 # Installation
 The easiest way to get started is to use the installer. This is found in the [releases](https://github.com/pynch-tv/Nexa/releases). The file is called `PynchNexaSetup-1.2.0.0.exe` (in this case version is `v1.2.0.0`).
 
-**Note 1**: The installer does **not** add entries into the Registry and does **not** alter any other system settings (like Environment Variables, Path, ...).
+**Note 1**: The installer does **not** add/remove/alter entries into the Registry and does **not** alter any other system settings (like Environment Variables, Path, ...).
 
-**Note 2**: **No** personal information is kept in any way. **No** cookies are used. 
+**Note 2**: **No** personal information is kept in any way. **No** cookies are used. Nexa does not attempt to connect to the internet.
+
+**Note 3**: The installer is self contained and has everything on-board to successfully install the software. Reason is that many audio video server are not connected to the internet at all, for safety reasons.
 
 ### Installer steps
 These are the indivisual installer steps:
