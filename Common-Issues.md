@@ -21,12 +21,6 @@ Then copy: `netsh.exe http add urlacl url=http://+:8080/ user=everyone sddl="D:(
 
 ![Screenshot 2024-01-12 213512](https://github.com/pynch-tv/Nexa/assets/4082369/4d838ffe-b0c8-49a4-8cdc-bad290eb4118)
 
-# No Servers discovered in the network
-
-But you are sure they are there, but on another network. Your machine probably has multiple Ethernet adapters and by default the first address is taken by Nexa.
-
-![Screenshot 2024-01-12 214000](https://github.com/pynch-tv/Nexa/assets/4082369/73921e6c-fe54-4532-8aaa-6eecfd57affe)
-
 # Clip not found
 
 EVS clip id's can get very funky: `4v#45{` - not very web friendly as part of the Url. So don't forget to `url encode` the arguments. The given example becomes `4v%2345%7B`
