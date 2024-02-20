@@ -10,7 +10,7 @@ The easiest way to get started is to use the installer. This is found in the [re
 **Note 3**: The installer is self contained and has everything on-board to successfully install the software. Reason is that many audio video server are not connected to the internet at all, for safety reasons.
 
 ### Installer steps
-These are the indivisual installer steps:
+These are the individual installer steps:
 
 ![Screenshot 2024-01-12 215545](https://github.com/pynch-tv/Nexa/assets/4082369/61cc0cd5-5244-450a-8cd0-de28d42a0dc3)
 
