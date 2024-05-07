@@ -11,3 +11,26 @@ response:
 **Note:** this uses the exact same serviceUrl as the service itself. Only 1 port number is used for both the service and the event service. Very handly.
 
 # Event service output
+
+```json
+{
+	"manufacturer": "EVS",
+	"model": "XT-Via",
+	"server": "XT2",
+	"topic": "program",
+	"action": "update",
+	"data": {
+		"program": "PGM1",
+		"state": "play",
+		"loop": "false",
+		"speed": 0,
+		"videoFormat": "1080i50",
+		"currectFrame": {
+			"timecode": "00:00:02:22"
+		},
+		"remainingFrames": {
+			"timecode": "00:00:00:03"
+		}
+	}
+}
+```
