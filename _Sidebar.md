@@ -1,14 +1,18 @@
 - [Website](https://pynch.tv/nexa) ↗
 - [Changelog](https://github.com/pynch-tv/Nexa/wiki/ChangeLog)
-- [Roadmap](Roadmap)
+- [[Roadmap | Roadmap]]
 - [API Reference](https://reactnative.dev/docs/components-and-apis)
 
+***
+
 ### Introduction
-- [Getting Started](https://github.com/pynch-tv/Nexa/wiki/Getting-Started)
+- [[Getting Started | Getting-Started]]
+
+***
 
 ### Installation
 - [[Installation Steps | Installation]]
-- [Configuration](https://github.com/pynch-tv/Nexa/wiki/Installation)
+- [[Configuration | Configuration]]
 
 ***
 
@@ -18,9 +22,9 @@
 ***
 
 ### Providers
-- [EVS LinX](https://github.com/pynch-tv/Nexa/wiki/EVS-LinX)
-- [Blackmagic Design HyperDeck](https://github.com/pynch-tv/Nexa/wiki/Blackmagic-Design-HyperDeck)
-- [Sony9Pin](https://github.com/pynch-tv/Nexa/wiki/Sony9Pin)
+- [[EVS LinX | LinX]]
+- [[Blackmagic Design HyperDeck | HyperDeck]]
+- [[Sony9Pin | Sony9Pin]]
 
 ***
 
