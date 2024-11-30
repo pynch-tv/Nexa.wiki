@@ -1,11 +1,11 @@
-- [Website](https://reactnative.dev) ↗
-- [Changelog](https://github.com/facebook/react-native/blob/main/CHANGELOG.md)
+- [Website](https://pynch.tv/nexa) ↗
+- [Changelog](https://github.com/pynch-tv/Nexa/wiki/ChangeLog)
 - [Roadmap](Roadmap)
 - [API Reference](https://reactnative.dev/docs/components-and-apis) ↗
 
 **Installer**
-- [Installation Steps](https://reactnative.dev/contributing/how-to-file-an-issue) ↗
-- [How to Build from Source](https://reactnative.dev/contributing/how-to-build-from-source) ↗
+- [Installation Steps](https://github.com/pynch-tv/Nexa/wiki/Installation) ↗
+- [Configuration](https://github.com/pynch-tv/Nexa/wiki/Installation) ↗
 
 **Usage**
 - [How to Run Tests](https://reactnative.dev/contributing/how-to-run-and-write-tests#running-tests) ↗
