@@ -5,30 +5,30 @@
 
 ***
 
-### Introduction
+### Introduction 🤝
 - [[Getting Started | Getting-Started]]
 
 ***
 
-### Installation
+### Installation 👶
 - [[Installation Steps | Installation]]
 - [[Configuration | Configuration]]
 
 ***
 
-### Common issues
+### Common issues 🪤
 - [How to Run Tests](https://reactnative.dev/contributing/how-to-run-and-write-tests#running-tests) ↗
 
 ***
 
-### Providers
+### Providers 🧰
 - [[EVS LinX | LinX]]
 - [[Blackmagic Design HyperDeck | HyperDeck]]
 - [[Sony9Pin | Sony9Pin]]
 
 ***
 
-### Documentation
+### Documentation 📚
 - [Introduction](https://reactnative.dev/docs/getting-started)
 - [Environment Setup](https://reactnative.dev/docs/environment-setup)
 - [Where to Get Help](https://reactnative.dev/help)
