@@ -3,12 +3,8 @@
 - [Roadmap](Roadmap)
 - [API Reference](https://reactnative.dev/docs/components-and-apis)
 
-***
-
 ### Introduction
 - [Getting Started](https://github.com/pynch-tv/Nexa/wiki/Getting-Started)
-
-***
 
 ### Installation
 - [[Installation Steps | Installation]]
