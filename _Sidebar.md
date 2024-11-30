@@ -13,7 +13,7 @@
 **Providers**
 - [EVS LinX](https://github.com/pynch-tv/Nexa/wiki/EVS-LinX) ↗
 - [Blackmagic Design HyperDeck](https://github.com/pynch-tv/Nexa/wiki/Blackmagic-Design-HyperDeck) ↗
-- [Sonmy9Pin](https://github.com/pynch-tv/Nexa/wiki/Sony9Pin) ↗
+- [Sony9Pin](https://github.com/pynch-tv/Nexa/wiki/Sony9Pin) ↗
 
 **Documentation**
 - [Introduction](https://reactnative.dev/docs/getting-started) ↗
