@@ -11,7 +11,7 @@
 ***
 
 ### Installation
-- [Installation Steps](https://github.com/pynch-tv/Nexa/wiki/Installation)
+- [[Installation Steps | Installation]]
 - [Configuration](https://github.com/pynch-tv/Nexa/wiki/Installation)
 
 ***
