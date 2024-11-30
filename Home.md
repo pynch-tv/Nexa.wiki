@@ -40,6 +40,7 @@ For example, for an application that depends on 30 services where each service h
 Reality is generally worse.
 
 <a name="principles" />
+
 ## What Design Principles Underlie Nexa?
 
 Nexa works by:
