@@ -12,6 +12,11 @@
 
 ### Installation 👶
 - [[Installation Steps | Installation]]
+
+
+***
+
+### Configuration 🤹
 - [[Configuration | Configuration]]
 
 ***
