@@ -5,14 +5,13 @@
 
 ***
 
-### Introduction 🤝
-- [[Getting Started | Getting-Started]]
-
-***
-
 ### Installation 👶
 - [[Installation Steps | Installation]]
 
+***
+
+### Introduction 🤝
+- [[Getting Started | Getting-Started]]
 
 ***
 
