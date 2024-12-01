@@ -1,12 +1,10 @@
-# Step by Step installer
-
 **Note 1**: The installer does **not** add/remove/alter entries into the Registry and does **not** alter any other system settings (like Environment Variables, Path, ...).
 
 **Note 2**: **No** personal information is kept in any way. **No** cookies are used. Nexa does not attempt to connect to the internet.
 
 **Note 3**: The installer is self contained and has everything on-board to successfully install the software. Most audioVideo servers in broadcast environments are not connected to the internet, for obvious safety reasons.
 
-### Installer steps
+### Installation, step by step
 These are the individual installer steps:
 
 ![p1](https://github.com/user-attachments/assets/4f222823-e12c-44c5-999b-e643e2f90ac4)
