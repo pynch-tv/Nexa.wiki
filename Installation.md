@@ -5,7 +5,7 @@ The easiest way to get started is to use the installer. This is found in the [re
 
 **Note 2**: **No** personal information is kept in any way. **No** cookies are used. Nexa does not attempt to connect to the internet.
 
-**Note 3**: The installer is self contained and has everything on-board to successfully install the software. Most audioVideo Servers are not connected to the internet, for safety reasons.
+**Note 3**: The installer is self contained and has everything on-board to successfully install the software. Most audioVideo servers in broadcast environments are not connected to the internet, for obvious safety reasons.
 
 ### Installer steps
 These are the individual installer steps:
