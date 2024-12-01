@@ -10,33 +10,33 @@ The easiest way to get started is to use the installer. This is found in the [re
 ### Installer steps
 These are the individual installer steps:
 
-![Screenshot 2024-01-12 215545](https://github.com/pynch-tv/Nexa/assets/4082369/61cc0cd5-5244-450a-8cd0-de28d42a0dc3)
+![p1](https://github.com/user-attachments/assets/4f222823-e12c-44c5-999b-e643e2f90ac4)
 
 This is the Pynch Nexa EULA, read carefully and decided if you want to agree.
 
-![Screenshot 2024-01-12 215600](https://github.com/pynch-tv/Nexa/assets/4082369/bf224a5c-939c-47b0-8882-12b4dda63d4c)
+![p2](https://github.com/user-attachments/assets/bfb01234-5005-4fd8-ace0-3a71409d0654)
 
-This is the EVS LinX EULA, read carefully and decided if you want to agree. Nexa ships with the EVS LinX libraries that require you to agree to the EVS EULA (as per their agreement).
+The EVS LinX Provider requires an extra EULA (Nexa ships with EVS LinX libraries that require this EULA), read it carefully and decided if you want to agree.
 
-![Screenshot 2024-01-12 215615](https://github.com/pynch-tv/Nexa/assets/4082369/6dcec635-79b2-4d46-b184-f2ae0eae6965)
+![p3](https://github.com/user-attachments/assets/41847716-a426-4144-ae40-add51ac2c890)
 
-Nexa can run as a Desktop application with a UI or as a Windows service - you decide here how to start. This can be changed later.
+Typically, Nexa installs for the local user, with a link to the Nexa UI on the Desktop.
 
-![Screenshot 2024-01-12 215630](https://github.com/pynch-tv/Nexa/assets/4082369/0c56efed-5dc2-4060-b176-e71f90727fe2)
+![p4](https://github.com/user-attachments/assets/18aa5ad3-a432-434f-b6b9-90bc2d72772d)
 
 Nexa can output Html for human consumption. To make the user experience recognizable to your organisation, you can spefify a service name and description, as well as landing page image and logo (displayed on all pages). By default 'vanilla' images are provided. The image are located in ProgramData folder (often `C:\ProgramData`) then `Pynch`, `Nexa `, `wwwroot`, `img`. Replace these images with yours. If the name differs, correct the names in the config.ini file.
 
-![Screenshot 2024-01-12 215724](https://github.com/pynch-tv/Nexa/assets/4082369/3b91f200-5da5-4c5a-996b-4190aa4f2163)
+![p5](https://github.com/user-attachments/assets/ab786fb2-41cd-4d67-a70b-3d0334e9b4bc)
 
 The root address is empty by default, but can be replaced with prefix, that will be visible in the root url of the service. So if you make root `/abc` the service root will be `http://<your ip>:8080/abc/v1`.
 
 The port is 8080 by default. If you change it later, you need to alter the http reservations as Administrator. See [here](https://github.com/pynch-tv/Nexa/wiki/Common-Issues#permissions-addressaccessdeniedexception).
 
-![Screenshot 2024-01-12 215735](https://github.com/pynch-tv/Nexa/assets/4082369/d1b291f7-9b44-4a99-af0c-d54be2553bed)
+![p6](https://github.com/user-attachments/assets/3078ac22-a178-4ab3-8441-350d2ed1e092)
 
 All set, ready to run
 
-![Screenshot 2024-01-12 215750](https://github.com/pynch-tv/Nexa/assets/4082369/0a9b2950-d30d-47f1-bdd8-bde63ff2c81c)
+![p8](https://github.com/user-attachments/assets/a60cdc02-3fa0-42a3-8262-97c1c2c9d6f2)
 
 ## Installed files and locations
 
