@@ -24,9 +24,9 @@ Typically, Nexa installs for the local user, with a link to the Nexa UI on the D
 
 ![p4](https://github.com/user-attachments/assets/18aa5ad3-a432-434f-b6b9-90bc2d72772d)
 
-Nexa can output Html for human consumption. To make the user experience recognizable to your organisation, you can spefify a service name and description, as well as landing page image and logo (displayed on all pages). By default 'vanilla' images are provided. The image are located in ProgramData folder (often `C:\ProgramData`) then `Pynch`, `Nexa `, `wwwroot`, `img`. Replace these images with yours. If the name differs, correct the names in the config.ini file.
+Nexa outputs json and html: json for machine consumption and html for human consumption. To make the user experience recognizable to your organisation, you can spefify a service name and description. Other material like logo and licenses can be customized later (see [configuration]())
 
-![p5](https://github.com/user-attachments/assets/ab786fb2-41cd-4d67-a70b-3d0334e9b4bc)
+![p5](https://github.com/user-attachments/assets/ab786fb2-41cd-4d67-a70b-3d0334e9b4bc)0
 
 The root address is empty by default, but can be replaced with prefix, that will be visible in the root url of the service. So if you make root `/abc` the service root will be `http://<your ip>:8080/abc/v1`.
 
