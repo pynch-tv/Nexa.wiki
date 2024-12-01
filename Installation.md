@@ -28,9 +28,11 @@ Nexa outputs json and html: json for machine consumption and html for human cons
 
 ![p5](https://github.com/user-attachments/assets/ab786fb2-41cd-4d67-a70b-3d0334e9b4bc)0
 
-The root address is empty by default, but can be replaced with prefix, that will be visible in the root url of the service. So if you make root `/abc` the service root will be `http://<your ip>:8080/abc/v1`.
+The root address is empty by default, but can be replaced with a path prefix, that will be visible in the root url of the service. So if you make root `/abc` the service root will be `http://<your ip>:8080/abc/v1`.
 
-The port is 8080 by default. If you change it later, you need to alter the http reservations as Administrator. See [here](https://github.com/pynch-tv/Nexa/wiki/Common-Issues#permissions-addressaccessdeniedexception).
+The port is 8080 by default.
+
+Both can be configured later.
 
 ![p6](https://github.com/user-attachments/assets/3078ac22-a178-4ab3-8441-350d2ed1e092)
 
