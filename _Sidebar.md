@@ -10,7 +10,7 @@
 
 ***
 
-### Introduction 🤝
+### Usage 🤝
 - [[Getting Started | Getting-Started]]
 
 ***
