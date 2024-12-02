@@ -23,7 +23,7 @@
 ***
 
 ### Common issues 🪤
-- [How to Run Tests](https://reactnative.dev/contributing/how-to-run-and-write-tests#running-tests) ↗
+- [[Port issues | Port]]
 
 ***
 
