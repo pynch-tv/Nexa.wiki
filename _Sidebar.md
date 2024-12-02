@@ -14,7 +14,6 @@
 - [[Getting Started | Getting-Started]]
 - [[Landing Page | Landing Page]]
 - [[Server | Server]]
-
 - [[Events | Events]]
 
 ***
