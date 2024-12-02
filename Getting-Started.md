@@ -11,4 +11,6 @@ Configuration of the Nexa server is described in the [Configuration Section](Con
 
 ## Linux or MacOS
 
+Linux and MacOS can accommodate Providers [HyperDeck](HyperDeck) and [Sony9Pin](Sony9Pin)
+
 Configuration of the Nexa server is described in the [Configuration Section](Configuration) of this wiki.
