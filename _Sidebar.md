@@ -15,6 +15,8 @@
 - [[Landing Page | Landing Page]]
 - [[Server | Server]]
 
+- [[Events | Events]]
+
 ***
 
 ### Configuration 🤹
