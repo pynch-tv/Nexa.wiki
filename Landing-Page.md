@@ -8,7 +8,7 @@ Every GET request to the Next API returns both `JSON` and `HTML`. This page will
 
 <img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 31 07" src="https://github.com/user-attachments/assets/5c71d714-6603-4f5a-9610-8defbe4d268b">
 
-`GET` started with the landing page `/?f=json`.
+`GET` started with the landing page `/?f=json`
 
 The Landing Page returns 2 parts
 1. Body
@@ -28,13 +28,36 @@ The body contains the service name and description (taken straight from the conf
 ```
 
 ### Headers
-The Link header is the interesting one: a comma separated list of Uris, between < and >
 
-`
-example
-`
+```http
+API-Version: 1.5.9052
+Link: <http://192.168.0.142:8080/v1?f=json>; rel="self"; type="application/json"; title="This document", <http://192.168.0.142:8080/v1?f=html>; rel="alternate"; type="text/html"; title="This document as HTML", <http://192.168.0.142:8080/v1/conformance>; rel="conformance"; type=""; title="conformance classes implemented by this audioVideoServer", <http://192.168.0.142:8080/v1/openapi.json>; rel="service-desc"; type="application/json"; title="Definition of the API in OpenAPI 3.0", <http://192.168.0.142:8080/v1/openapi.yaml>; rel="service-desc"; type="application/vnd.oai.openapi+json;version=3.0"; title="Definition of the API in OpenAPI 3.0", <http://192.168.0.142:8080/v1/servers>; rel="data"; type=""; title="Access the server collection"
+Content-Type: application/json
+Content-Length: 119
+X-Powered-By: dotNetExpress
+Connection: Close
+Date: Wed, 16 Oct 2024 14:06:10 GMT
+```
+
+The `Link` header contains some interesting links:
+
+```
+<http://192.168.0.142:8080/v1?f=json>; rel="self"; type="application/json"; title="This document",
+<http://192.168.0.142:8080/v1?f=html>; rel="alternate"; type="text/html"; title="This document as HTML", 
+<http://192.168.0.142:8080/v1/conformance>; rel="conformance"; type=""; title="conformance classes implemented by this audioVideoServer",
+<http://192.168.0.142:8080/v1/openapi.json>; rel="service-desc"; type="application/json"; title="Definition of the API in OpenAPI 3.0",
+<http://192.168.0.142:8080/v1/openapi.yaml>; rel="service-desc"; type="application/vnd.oai.openapi+json;version=3.0"; title="Definition of the API in OpenAPI 3.0",
+<http://192.168.0.142:8080/v1/servers>; rel="data"; type="servers"; title="Access the server collection"
+```
+
+> Do not hardcode the paths to the api or server, instead get the path from the links received from the landing page. 
+
+So to get the URI of `servers`, search the list of returned URIs where `rel` equals `"data"`
+
 
 ## API
+<img width="586" alt="Scherm­afbeelding 2024-12-02 om 08 43 17" src="https://github.com/user-attachments/assets/271ad395-73b1-4063-8a29-e26b16e6a5d0">
+
 `/openapi?f=json`
 
 ## Conformance
@@ -42,4 +65,6 @@ example
 
 
 ## Servers
+<img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 45 01" src="https://github.com/user-attachments/assets/b00deb7b-4f62-4d77-8b15-be1297d8a1c7">
+
 `/servers?f=json`
