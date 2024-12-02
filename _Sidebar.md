@@ -23,6 +23,7 @@
 ***
 
 ### Common issues 🪤
+- [[HTTP issues | HTTP]]
 - [[Port issues | Port]]
 
 ***
