@@ -8,6 +8,10 @@ Every GET request to the Next API can return `JSON` or `HTML`. This page will fo
 
 <img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 31 07" src="https://github.com/user-attachments/assets/5c71d714-6603-4f5a-9610-8defbe4d268b">
 
+Retrieves the landing page. The purpose of the landing page is to provide clients with a starting point for using the API. Any resource exposed through an API can be accessed by following paths or links starting from the landing page.
+
+The landing page includes three metadata elements; title, description, and attribution. Only the title is required. These three elements describe the API as a whole. Clients can expect to encounter metadata which is more resource-specific as they follow links and paths from the landing page.
+
 `GET` started with the landing page `/?f=json`
 
 The Landing Page returns 2 parts
@@ -59,6 +63,8 @@ So to get the URI of `servers`, search the list of returned URIs where `rel` equ
 <img width="586" alt="Scherm­afbeelding 2024-12-02 om 08 43 17" src="https://github.com/user-attachments/assets/271ad395-73b1-4063-8a29-e26b16e6a5d0">
 
 `/openapi?f=json`
+
+Retrieves the API definition which describes the capabilities provided by that API. This resource can be used by developers to understand the API, by software clients to connect to the server, and by development tools to support the implementation of servers and clients.
 
 ## Conformance
 `/conformance?f=json`
