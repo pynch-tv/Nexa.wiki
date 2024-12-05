@@ -50,7 +50,7 @@ The `Link` header contains some interesting links:
 <http://192.168.0.142:8080/v1/servers>; rel="data"; type="servers"; title="Access the server collection"
 ```
 
-> Do not hardcode the paths to the api or server, instead get the path from the links received from the landing page. 
+> Do not hardcode the paths to the api or server in your application, instead get the path from the links received from the landing page. 
 
 So to get the URI of `servers`, search the list of returned URIs where `rel` equals `"data"`
 
