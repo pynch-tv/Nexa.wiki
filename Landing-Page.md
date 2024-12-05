@@ -20,7 +20,7 @@ The Landing Page returns 2 parts
 
 ### Body
 
-The body contains the service name and description (taken straight from the config file).
+The body contains the service title and description (taken straight from the config file). The Attribution is omitted here.
 
 ```json
 {
