@@ -75,3 +75,5 @@ Provides a list declaring the modules that are implemented by the API. These mod
 <img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 45 01" src="https://github.com/user-attachments/assets/b00deb7b-4f62-4d77-8b15-be1297d8a1c7">
 
 `/servers?f=json`
+
+Retrieves information which describes the set of supported servers.
