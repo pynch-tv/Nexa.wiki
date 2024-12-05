@@ -1,6 +1,6 @@
 Every GET request to the Next API can return `JSON` or `HTML`. This page will focus on the JSON response coming from the Next server. Content genociated can be done in 2 ways:
 1. part of the query part of the path
-`/?f=json`
+`/?f=json` (`/?f= application/json ` will also work)
 2. In the request Header
 `Accept application/json`
 
