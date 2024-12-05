@@ -65,7 +65,6 @@ So to get the URI of `servers`, search the list of returned URIs where `rel` equ
 
 Provides a list declaring the modules that are implemented by the API. These modules are referred to as Conformance Classes. The list of Conformance Classes is key to understanding and using the Nexa API.
 
-
 ## Servers
 <img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 45 01" src="https://github.com/user-attachments/assets/b00deb7b-4f62-4d77-8b15-be1297d8a1c7">
 
