@@ -1,4 +1,4 @@
-Assuming the installer ran successfully, Nexa can run ob Windows, Linux and MacOS.
+Assuming the installer ran successfully, Nexa can run on Windows, Linux and MacOS.
 
 ## Windows
 
