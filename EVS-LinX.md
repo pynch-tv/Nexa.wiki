@@ -7,6 +7,9 @@ The LinX protocol will discovery all available XT's on the network and Nexa will
 
 
 ### Configuration
+
+XT's machines are configured using ...
+
 #### Allow and Deny list
 
 ##### Location
