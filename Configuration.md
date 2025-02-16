@@ -2,6 +2,21 @@
 
 The Nexa configuration file ..
 
+### Nexa.ini
+
+#### Location
+
+`Nexa.ini` is located at `%LOCALAPPDATA%\Pynch\Nexa\Config`
+
+|OS|Location
+|---|---
+|Windows|`C:\Users\<username>\AppData\Local\Pynch\Nexa\Config`
+|MacOS|`wefg`
+|Linux|`er`
+
+
+#### Content
+
 ```ini
 [service]
 name=Service name
