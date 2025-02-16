@@ -89,6 +89,8 @@ Response: `200 OK`
 
 No Body
 
+> Both clip and status are optional arguments. To load only the clip, remove the `status`. To just Start a clip, do not specify `clip `
+
 ### Jog Forward
 
 Request:
