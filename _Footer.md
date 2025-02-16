@@ -1,1 +1,1 @@
-Nexa • [API Usage Guide](https://reactnative.dev/contributing/overview) • [Getting Started](https://reactnative.dev/docs/getting-started) • [Website](https://reactnative.dev)
+Nexa • [API Usage Guide](https://pynch.tv/overview) • [Getting Started](https://pynch.tv/docs/getting-started) • [Website](https://pynch.tv)
