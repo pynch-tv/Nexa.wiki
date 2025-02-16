@@ -8,7 +8,9 @@ Request
 GET http://localhost:8080/v1/servers/HAL9000/outputs
 ```
 
-Response:
+Response: `200 OK`
+
+Body:
 ```json
 {
   "numberMatched": 1,
@@ -50,8 +52,9 @@ Request:
 GET http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
 ```
 
-Response:
+Response: `200 OK`
 
+Body:
 ```json
 {
   "id": "PGM1",
@@ -82,4 +85,6 @@ Body:
 }
 ```
 
-Response: `200 OK`
+Response: `200 OK` 
+
+No Body
