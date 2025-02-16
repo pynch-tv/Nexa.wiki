@@ -53,6 +53,7 @@ username=
 password=
 
 [event]
+; emits an idle message on both SSE and WebSocket, indicating that Nexa is alive
 idleTimeout=2
 ```
 
