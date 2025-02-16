@@ -31,9 +31,11 @@ description=Service description (change in config.ini)
 root=
 ; Port used by the service. Defaults 8080
 port=8080
-; if true, the http connection will be kept open for a duration specified in keepAliveTimeout (in seconds)
-; This will increase performance when a lot of consecutive API calls
+; Keep the connection open for faster consecutive API calls
 keepAlive=True
+; An integer that is the time in seconds that the host will allow an idle connection to remain open before it is closed.
+; A connection is idle if no data is sent or received by a host. A host may keep an idle connection open for longer than
+; timeout seconds, but the host should attempt to retain a connection for at least timeout seconds.
 keepAliveTimeout=2
 ; 
 maxConcurrentListeners=10
