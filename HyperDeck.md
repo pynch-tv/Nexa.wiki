@@ -1,5 +1,8 @@
 Nexa communicates with HyperDecks over the Blackmagic Design HyperDeck protocol.
 
+### Discovery
+The HyperDeck protocol will discovery all available HyperDecks on the network (using the Bonjour/mDNS protocol) and Nexa will challenge the IP of the found machines against the Allow and Deny lists.
+
 ### Configuration
 
 #### Allow and Deny list
