@@ -31,8 +31,11 @@ description=Service description (change in config.ini)
 root=
 ; Port used by the service. Defaults 8080
 port=8080
+; if true, the http connection will be kept open for a duration specified in keepAliveTimeout (in seconds)
+; This will increase performance when a lot of consecutive API calls
 keepAlive=True
 keepAliveTimeout=2
+; 
 maxConcurrentListeners=10
 
 [log]
