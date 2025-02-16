@@ -17,7 +17,3 @@ The Nexa configuration file ..
 ```ini
 ```
 
-### Sony9Pin
-
-```ini
-```
