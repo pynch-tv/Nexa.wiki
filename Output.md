@@ -79,9 +79,16 @@ Body:
 ```json
 {
   "clip": {
-    "id": "1.HyperDeck0006mp4"
+    "id": "1.HyperDeck0006mp4",
+    "offset": {
+      "seconds": 1
+    },
+    "duration": {
+      "timecode": "00:00:01:25"
+    }
   },
-  "status": "start"
+  "status": "start",
+  "speed": 100
 }
 ```
 
@@ -89,7 +96,7 @@ Response: `200 OK`
 
 No Body
 
-> Both clip and status are optional arguments. To load only the clip, remove the `status`. To just Start a clip, do not specify `clip `
+> Both `clip`, `status` & `speed` are optional arguments (and so are `offset `and `duration `in clip)). To load only the clip, remove all other fields.
 
 ### Jog Forward
 
