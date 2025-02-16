@@ -19,6 +19,7 @@ The Nexa configuration file ..
 
 ```ini
 [service]
+; name and description are used by Nexa at the top of html responses. Makes the service recognizable to users
 name=Service name
 description=Service description (change in config.ini)
 
@@ -35,9 +36,10 @@ port=8080
 keepAlive=True
 ; An integer that is the time in seconds that the host will allow an idle connection to remain open before it is closed.
 ; A connection is idle if no data is sent or received by a host. A host may keep an idle connection open for longer than
-; timeout seconds, but the host should attempt to retain a connection for at least timeout seconds.
+; timeout seconds, but the host should attempt to retain a connection for at least timeout seconds. Defaults to 2 (seconds)
+; (0 will disable keepAlive)
 keepAliveTimeout=2
-; 
+; Nexa will spawn 10 listeners, ready to accept connections. Defaults to 10.
 maxConcurrentListeners=10
 
 [log]
