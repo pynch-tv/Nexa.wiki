@@ -1,7 +1,7 @@
 - [Website](https://pynch.tv/nexa) ↗
 - [Changelog](https://github.com/pynch-tv/Nexa/wiki/ChangeLog)
 - [[Roadmap | Roadmap]]
-- [API Reference](https://reactnative.dev/docs/components-and-apis)
+- [API Reference](https://app.swaggerhub.com/apis/pynch/Nexa/1.0.0)
 
 ***
 
