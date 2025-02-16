@@ -2,7 +2,7 @@ Assuming the installer ran successfully, Nexa can run on Windows, Linux and MacO
 
 ## Windows
 
-As a Windows application with UI:
+As a Windows application with UI (Windows only):
 
 <img src="https://github.com/user-attachments/assets/37d43a0e-f7a5-4a28-807d-4f7c3866c35f" width="900">
 
