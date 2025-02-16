@@ -68,7 +68,7 @@ Example:
 
 ##### Location
 
- `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
+ `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\BlackmagicDesign.HyperDeck`
 
 ##### Content
 
