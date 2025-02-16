@@ -88,3 +88,39 @@ Body:
 Response: `200 OK` 
 
 No Body
+
+### Jog Forward
+
+Request:
+```http
+PATCH http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
+```
+
+Body:
+```json
+{
+  "jog": "+00:00:00:05"
+}
+```
+
+Response: `200 OK` 
+
+No Body
+
+### Shuttle Forward at half Speed
+
+Request:
+```http
+PATCH http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
+```
+
+Body:
+```json
+{
+  "shuttle": "-50"
+}
+```
+
+Response: `200 OK` 
+
+No Body
