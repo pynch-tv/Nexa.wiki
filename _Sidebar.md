@@ -31,6 +31,6 @@
 ***
 
 ### Providers 🧰
-- [[EVS LinX | LinX]]
+- [[EVS LinX | EVS-LinX]]
 - [[Blackmagic Design HyperDeck | HyperDeck]]
 - [[Sony9Pin | Sony9Pin]]
