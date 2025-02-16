@@ -24,6 +24,8 @@ name=Service name
 description=Service description (change in config.ini)
 
 [http]
+; Nexa will bind to all available IP's on a machine.
+;
 ; Root path of the service
 ; if left empty, the service http://localhost:8080/v1
 ; if filled out, it will be place in between the port number and the /version.
