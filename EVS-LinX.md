@@ -2,6 +2,10 @@
 
 Nexa connects to EVS XT's using the EVS LinX protocol.
 
+### Discovery
+The LinX protocol will discovery all available XT's on the network and Nexa will challenge the IP of the found machines against the Allow and Deny lists.
+
+
 ### Configuration
 #### Allow and Deny list
 
