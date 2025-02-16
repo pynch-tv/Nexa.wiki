@@ -31,7 +31,7 @@ description=Service description (change in config.ini)
 root=
 ; Port used by the service. Defaults 8080
 port=8080
-; Keep the connection open for faster consecutive API calls
+; Keep the connection open for faster consecutive API calls. Used together with keepAliveTimeout
 keepAlive=True
 ; An integer that is the time in seconds that the host will allow an idle connection to remain open before it is closed.
 ; A connection is idle if no data is sent or received by a host. A host may keep an idle connection open for longer than
