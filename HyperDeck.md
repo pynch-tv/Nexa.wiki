@@ -1,5 +1,1 @@
-
-![images](https://github.com/user-attachments/assets/2c89fbce-7a26-4323-a7fd-d07673ad6ada)
-
-
-Blackmagic Design HyperDeck
+Nexa communicates with HyperDecks over the Blackmagic Design HyperDeck protocol.
