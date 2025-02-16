@@ -23,18 +23,25 @@ name=Service name
 description=Service description (change in config.ini)
 
 [http]
+; Root path of the service
+; if left empty, the service http://localhost:8080/v1
+; if filled out, it will be place in between the port number and the /version.
+;   root=emg/car34
+; will result in a serviceUrl: http://localhost:8080/emg/car34/v1
 root=
+; Port used by the service. Defaults 8080
 port=8080
 keepAlive=True
 keepAliveTimeout=2
 maxConcurrentListeners=10
 
 [log]
+; Valid levels are: trace, debug, info, warn, error, fatal, off
 level=info
 
 [authentication]
 ; Basic access authentication parameters. 
-; Provide both a username and password and HTTP Basic will be activated
+; HTTP Basic will be activated if both a username and password are filled in
 username=
 password=
 
