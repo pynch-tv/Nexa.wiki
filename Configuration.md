@@ -59,5 +59,5 @@ idleTimeout=2
 
 ## Provider Configuration
 
-[EVS LinX](https://github.com/pynch-tv/Nexa/wiki/EVS-LinX)
-[HyperDeck](https://github.com/pynch-tv/Nexa/wiki/HyperDeck)
+* [EVS LinX](https://github.com/pynch-tv/Nexa/wiki/EVS-LinX)
+* [HyperDeck](https://github.com/pynch-tv/Nexa/wiki/HyperDeck)
