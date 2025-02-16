@@ -33,6 +33,8 @@ maxConcurrentListeners=10
 level=info
 
 [authentication]
+; Basic access authentication parameters. 
+; Provide both a username and password and HTTP Basic will be activated
 username=
 password=
 
