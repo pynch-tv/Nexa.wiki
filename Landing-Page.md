@@ -4,7 +4,7 @@ Every GET request to the Next API can return `JSON` or `HTML`. This page will fo
 2. In the request Header
 `Accept application/json`
 
-Nexa was tested with [Insomnia](https://insomnia.rest/)and [Bruno API](https://www.usebruno.com/) clients.
+Nexa was tested with [Insomnia](https://insomnia.rest/) and [Bruno API](https://www.usebruno.com/) clients.
 
 ## Landing Page
 
