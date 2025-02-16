@@ -6,6 +6,9 @@ Every GET request to the Next API can return `JSON` or `HTML`. This page will fo
 
 Nexa was tested with [Insomnia](https://insomnia.rest/) and [Bruno API](https://www.usebruno.com/) clients.
 
+## Bruno Files
+Bruno files are copied in the users Documents folder: `Documents/Pynch/Nexa/Bruno` 
+
 ## Landing Page
 
 <img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 31 07" src="https://github.com/user-attachments/assets/5c71d714-6603-4f5a-9610-8defbe4d268b">
