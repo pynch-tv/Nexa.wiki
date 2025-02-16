@@ -98,6 +98,8 @@ No Body
 
 > Both `clip`, `status` & `speed` are optional arguments (and so are `offset `and `duration `in clip)). To load only the clip, remove all other fields.
 
+> `speed `is in %. 100 is normal forward speed, -50 goes backward at half speed.
+
 ### Jog Forward
 
 Request:
