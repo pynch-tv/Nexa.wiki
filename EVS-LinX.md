@@ -6,9 +6,9 @@ Nexa connects to EVS XT's using the EVS LinX protocol.
 The LinX protocol will discovery all available XT's on the network and Nexa will challenge the IP of the found machines against the Allow and Deny lists.
 
 
-### Configuration
+### Provider Configuration
 
-XT's machines are configured using ...
+This configuration is across all discovery machines on the network.
 
 #### Allow and Deny list
 
@@ -28,13 +28,18 @@ Example:
 11.11.11.10
 ```
 
-### Configuration per XT
+### Machine Configuration
+
+When connecting to a machine for the first time, a config file is created.
 
 #### Media Upload (to XT)
 
 Media can be uploaded using the API (HTTP `POST` to `/clips` path). The media resource will be placed inside a dedicated folder on the XT network for the machine to pick it up.
 
 #### Dedicated folder configuration
+
+```txt
+```
 
 #### Events
 
