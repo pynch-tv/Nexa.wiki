@@ -4,7 +4,7 @@
 
 **Request:**
 ```http
-GET http://localhost:8080/v1/events
+GET http://127.0.0.1:8080/v1/events
 ```
 `No Body`
 
