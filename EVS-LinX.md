@@ -27,3 +27,18 @@ Example:
 10.10.10.9
 11.11.11.10
 ```
+
+### Configuration per XT
+
+#### Media Upload (to XT)
+
+Media can be uploaded using the API (HTTP `POST` to `/clips` path). The media resource will be placed inside a dedicated folder on the XT network for the machine to pick it up.
+
+#### Dedicated folder configuration
+
+#### Events
+
+
+#### Media Download (from XT)
+
+No possible.
