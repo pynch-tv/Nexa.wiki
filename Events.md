@@ -41,3 +41,12 @@ Body:
 The service exposes 2 types of events streams:
 * WebSocket
 * Server Sent Events
+
+## Subscribe to Nexa events
+
+### Server Sent Events
+
+Open a browser and point the url to `http://localhost:8080/v1/subscribe`
+A webpage will open an all events will scroll by
+
+> Note: idle messages will not be visible in the webpage
