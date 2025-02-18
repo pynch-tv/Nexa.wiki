@@ -14,6 +14,7 @@ This configuration is across all discovery machines on the network.
 
 ##### Location
 
+Both `allowlist.cgf` and `denylist.cfg` are location in the LinX Provider folder:
  `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
 
 ##### Content
