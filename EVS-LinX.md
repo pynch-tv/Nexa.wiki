@@ -39,7 +39,15 @@ Media can be uploaded using the API (HTTP `POST` to `/clips` path). The media re
 
 #### Dedicated folder configuration
 
-```txt
+```ini
+[Channels]
+Outputs=
+Inputs=
+
+[Media]
+ScanFolder=
+ScanFolder.DONE=
+ScanFolder.ERROR=
 ```
 
 #### Events
