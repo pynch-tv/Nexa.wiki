@@ -37,7 +37,11 @@ When connecting to a machine for the first time, a config file is created.
 
 Media can be uploaded using the API (HTTP `POST` to `/clips` path). The media resource will be placed inside a folder (ScanFolder, see below) on the XT network for the machine to pick it up.
 
-#### Dedicated folder configuration
+
+#### Channels
+When `Outputs` is empty, all Channels will be active in Nexa. The below example only allows PGM2 and PGM3 to be activated in Nexa. Same for `Inputs`.
+
+#### Example configuration
 
 ```ini
 [Channels]
