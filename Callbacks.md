@@ -73,18 +73,17 @@ A singular object in Nexa includes `Server`, `Clip`, `Playlist`, `Output` and `I
 ### Examples
 ```json
 {
-  "timeStamp": "2025-03-04T21:13:16.2889667+01:00",
+{
+  "timeStamp": "2025-03-04T21:29:13.8892724+01:00",
   "manufacturer": "EVS",
   "server": "A000000",
   "topic": {
-    "name": "outputs"
+    "name": "output",
+    "id": "PGM2"
   },
-  "action": "add",
-  "data": [
-    {
-      "id": "PGM1",
-      "name": "PGM1"
-    }
-  ]
+  "action": "change",
+  "data": {
+    "state": "Ready"
+  }
 }
 ```
