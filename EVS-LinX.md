@@ -21,7 +21,7 @@ Provide username and password in config.ini if your XT network requires authenti
 ```ini
 [Access]
 Allow=127.0.0.1, 127.0.0.2
-Deny=127.0.0.2
+Deny=127.0.0.3
 
 [Authentication]
 Username=
