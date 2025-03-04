@@ -53,21 +53,29 @@ Collections in Nexa includes `Clips`, `Playlists`, `Outputs` and `Inputs`
 A singular object in Nexa includes `Server`, `Clip`, `Playlist`, `Output` and `Input`
 
 ### Schema
-```json
-{
-  "timeStamp": { "type": "string", "format": "date-time" },
-  "manufacturer": { "type": "string" },
-  "server": { "type": "string" },
-  "topic":
-    {
-      "type": "object",
-      "properties":
-        { "name": { "type": "string" }, "id": { "type": "string" } },
-    },
-  "action": { "type": "string" },
-  "data": { "type": "object", "properties": { "state": { "type": "string" } } },
-}
-
+```yaml
+---
+timeStamp:
+  type: string
+  format: date-time
+manufacturer:
+  type: string
+server:
+  type: string
+topic:
+  type: object
+  properties:
+    name:
+      type: string
+    id:
+      type: string
+action:
+  type: string
+data:
+  type: object
+  properties:
+    state:
+      type: string
 ```
 
 ### Examples
