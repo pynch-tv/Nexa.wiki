@@ -12,7 +12,8 @@ timeStamp:
   format: date-time
 manufacturer:
   type: string
-  enum: [EVS]
+  enum:
+    - EVS
 server:
   type: string
 topic:
@@ -20,9 +21,16 @@ topic:
   properties:
     name:
       type: string
+    enum:
+      - clips
+      - outputs
+      - inputs
+      - playlists
 action:
   type: string
-  enum: [add, remove]
+  enum:
+    - add
+    - remove
 data:
   type: array
   items:
