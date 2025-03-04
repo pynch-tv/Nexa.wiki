@@ -17,6 +17,10 @@ Add a comma separated list of ip addresses (in v4 format) that are allowed or th
 ##### Authentication
 Provide username and password in config.ini if your XT network needs authentication.
 
+##### Example config.ini
+```ini
+```
+
 ### Machine Configuration
 
 When connecting to a machine for the first time, a config file is created.
