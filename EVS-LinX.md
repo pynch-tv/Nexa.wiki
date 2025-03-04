@@ -47,7 +47,7 @@ When `Outputs` is empty, all Channels will be active in Nexa. The below example 
 
 ```ini
 [Channels]
-Outputs=PGM2,PGM3
+Outputs=PGM2, PGM3
 Inputs=REC3
 
 [Media]
