@@ -41,9 +41,6 @@ Media can be uploaded using the API (HTTP `POST` to `/clips` path). The media re
 #### Channels
 When `Outputs` is empty, all Channels will be active in Nexa. The below example only allows PGM2 and PGM3 to be activated in Nexa. Same for `Inputs`.
 
-#### Authentication
-Fill these out if your .XT requires authentication.
-
 #### Example configuration `config.Axxxxxx.ini`
 
 ```ini
@@ -55,11 +52,6 @@ Inputs=REC3
 ScanFolder=\\127.0.0.1\ScanFolder\ToXT-A000000
 ScanFolder.DONE=
 ScanFolder.ERROR=
-
-[Authentication]
-Username=
-Password=
-
 ```
 
 #### Events
