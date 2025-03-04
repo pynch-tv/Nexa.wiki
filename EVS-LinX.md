@@ -15,7 +15,7 @@ LinX Provider folder: `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
 Add a comma separated list of ip addresses (in v4 format) that are allowed or that need to be denied.
 
 ##### Authentication
-Provide username and password in config.ini if your XT network needs authentication.
+Provide username and password in config.ini if your XT network requires authentication.
 
 ##### Example config.ini
 ```ini
