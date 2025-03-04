@@ -42,7 +42,7 @@ data:
         type: string
 ```
 
-### Examples
+### Example
 
 ```json
 {
@@ -103,7 +103,7 @@ data:
       type: string
 ```
 
-### Examples
+### Example
 ```json
 {
   "timeStamp": "2025-03-04T21:29:13.8892724+01:00",
