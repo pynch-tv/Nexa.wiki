@@ -8,7 +8,8 @@ The LinX protocol will discovery all available XT's on the network and Nexa will
 
 ### Provider Configuration
 
-LinX Provider folder: `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
+LinX Provider folder: `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`.
+
 File name `config.ini` (an empty config.ini is created if Nexa can't find one)
 
 #### Allow and Deny list
