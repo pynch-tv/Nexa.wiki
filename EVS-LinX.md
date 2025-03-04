@@ -10,6 +10,11 @@ The LinX protocol will discovery all available XT's on the network and Nexa will
 
 This configuration is across all discovery machines on the network.
 
+#### Configuration file
+
+##### Authentication
+Provide username and password in config.ini
+
 #### Allow and Deny list
 
 ##### Location
