@@ -5,24 +5,31 @@ Collections in Nexa includes `Clips`, `Playlists`, `Outputs` and `Inputs`
 
 ### Schema
 
-```json
-{
-  "timeStamp": { "type": "string", "format": "date-time" },
-  "manufacturer": { "type": "string" },
-  "server": { "type": "string" },
-  "topic": { "type": "object", "properties": { "name": { "type": "string" } } },
-  "action": { "type": "string" },
-  "data":
-    {
-      "type": "array",
-      "items":
-        {
-          "type": "object",
-          "properties":
-            { "id": { "type": "string" }, "name": { "type": "string" } },
-        },
-    },
-}
+```yaml
+---
+timeStamp:
+  type: string
+  format: date-time
+manufacturer:
+  type: string
+server:
+  type: string
+topic:
+  type: object
+  properties:
+    name:
+      type: string
+action:
+  type: string
+data:
+  type: array
+  items:
+    type: object
+    properties:
+      id:
+        type: string
+      name:
+        type: string
 ```
 
 ### Examples
