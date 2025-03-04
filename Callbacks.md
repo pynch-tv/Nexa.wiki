@@ -12,6 +12,7 @@ timeStamp:
   format: date-time
 manufacturer:
   type: string
+  enum: [EVS]
 server:
   type: string
 topic:
@@ -21,6 +22,7 @@ topic:
       type: string
 action:
   type: string
+  enum: [add, remove]
 data:
   type: array
   items:
