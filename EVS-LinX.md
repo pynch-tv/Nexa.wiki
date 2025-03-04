@@ -18,7 +18,7 @@ Add a comma separated list of ip addresses (in v4 format) that are allowed or th
 ##### Authentication
 Provide username and password in config.ini if your XT network requires authentication.
 
-##### Example config.ini
+##### Example `config.ini`
 ```ini
 [Access]
 Allow=127.0.0.1, 127.0.0.2
@@ -31,7 +31,9 @@ Password=
 
 ### Machine Configuration
 
-When connecting to a machine for the first time, a config file is created.
+When connecting to a machine for the first time, a machine config file is created.
+
+File name is `config.Axxxxxx.ini`, where Axxxxxx is your machines unique id.
 
 #### Media Upload (to XT)
 
