@@ -88,6 +88,9 @@ topic:
       type: string
       enum:
         - clip
+        - output
+        - input
+        - playlist
     id:
       type: string
 action:
