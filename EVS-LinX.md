@@ -41,13 +41,18 @@ Media can be uploaded using the API (HTTP `POST` to `/clips` path). The media re
 
 ```ini
 [Channels]
-Outputs=
-Inputs=
+Outputs=PGM2,PGM3
+Inputs=REC3
 
 [Media]
-ScanFolder=
+ScanFolder=\\127.0.0.1\ScanFolder\ToXT-A000000
 ScanFolder.DONE=
 ScanFolder.ERROR=
+
+[Authentication]
+Username=
+Password=
+
 ```
 
 #### Events
