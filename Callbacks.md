@@ -77,6 +77,8 @@ timeStamp:
   format: date-time
 manufacturer:
   type: string
+  enum:
+    - EVS
 server:
   type: string
 topic:
@@ -84,6 +86,8 @@ topic:
   properties:
     name:
       type: string
+      enum:
+        - clip
     id:
       type: string
 action:
