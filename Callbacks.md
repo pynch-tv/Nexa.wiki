@@ -115,7 +115,7 @@ data:
   },
   "action": "change",
   "data": {
-    "state": "Ready"
+    "state": "Ready", "mode": "Clip", "speed":0
   }
 }
 ```
