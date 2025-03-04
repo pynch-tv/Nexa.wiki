@@ -9,9 +9,6 @@ The LinX protocol will discovery all available XT's on the network and Nexa will
 ### Provider Configuration
 
 This configuration is across all discovery machines on the network.
-
-#### Configuration file
-
 LinX Provider folder: `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
 
 #### Allow and Deny list
