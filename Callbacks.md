@@ -99,7 +99,7 @@ action:
 data:
   type: object
   properties:
-    state:
+    property:
       type: string
 ```
 
