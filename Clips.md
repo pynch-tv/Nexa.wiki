@@ -53,3 +53,9 @@ Response: `200 OK`
 ```
 
 ## Uploading a (new) clip
+
+### MultiPart Form
+
+```http
+Content-Type multipart/form-data
+```
