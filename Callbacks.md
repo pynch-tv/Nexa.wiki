@@ -71,6 +71,7 @@ topic:
       type: string
 action:
   type: string
+  enum: [change]
 data:
   type: object
   properties:
