@@ -11,7 +11,6 @@
 ***
 
 ### API Usage 🤝
-- [[Getting Started | Getting-Started]]
 - [[Landing Page | Landing Page]]
 - [[Server | Server]]
 - [[Output| Output]]
