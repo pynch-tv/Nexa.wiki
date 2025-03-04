@@ -12,27 +12,13 @@ This configuration is across all discovery machines on the network.
 
 #### Configuration file
 
-##### Authentication
-Provide username and password in config.ini if your XT network needs authentication.
+LinX Provider folder: `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
 
 #### Allow and Deny list
+Add a comma separated list of ip addresses (in v4 format) that are allowed or that need to be denied.
 
-##### Location
-
-Both `allowlist.cgf` and `denylist.cfg` are location in the LinX Provider folder:
- `%ALLUSERSPROFILE%\Pynch\Nexa\Providers\EVS.LinX\Win64`
-
-##### Content
-
-`allowlist.cgf` contains a list of ip address that are allowed by Nexa
-`denylist.cfg` contains a list of ip address that are not allowed by Nexa
-
-Example: 
-
-```cfg
-10.10.10.9
-11.11.11.10
-```
+##### Authentication
+Provide username and password in config.ini if your XT network needs authentication.
 
 ### Machine Configuration
 
