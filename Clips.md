@@ -56,7 +56,5 @@ Response: `200 OK`
 
 ### MultiPart Form
 
-#### Header
-```
-Content-Type = multipart/form-data
-```
+### Binarcy file
+> deprecated
