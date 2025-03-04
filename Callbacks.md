@@ -81,7 +81,6 @@ data:
 ### Examples
 ```json
 {
-{
   "timeStamp": "2025-03-04T21:29:13.8892724+01:00",
   "manufacturer": "EVS",
   "server": "A000000",
