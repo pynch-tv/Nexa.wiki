@@ -37,7 +37,7 @@ File name is `config.Axxxxxx.ini`, where Axxxxxx is your machines unique id.
 
 #### Media Upload (to XT)
 
-Media can be uploaded using the API (HTTP `POST` to `/clips` path). 
+Media can be uploaded using the API (HTTP `POST` `multipart/form-data` to `/clips` path). 
 
 ##### Inner workings
 The media resource will initially be placed inside the `tmp` folder and when upload is fully completed, the file in the `tmp` folder will be moved into the ScanFolder on the XT network for the machine to pick it up.
