@@ -7,7 +7,7 @@ Collections in Nexa includes `Clips`, `Playlists`, `Outputs` and `Inputs`
 
 ```json
 {
-  "timeStamp": { "type": "string" },
+  "timeStamp": { "type": "string", "format": "date-time" },
   "manufacturer": { "type": "string" },
   "server": { "type": "string" },
   "topic": { "type": "object", "properties": { "name": { "type": "string" } } },
