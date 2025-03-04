@@ -58,19 +58,16 @@ A singular object in Nexa includes `Server`, `Clip`, `Playlist`, `Output` and `I
   "timeStamp": { "type": "string", "format": "date-time" },
   "manufacturer": { "type": "string" },
   "server": { "type": "string" },
-  "topic": { "type": "object", "properties": { "name": { "type": "string" } } },
-  "action": { "type": "string" },
-  "data":
+  "topic":
     {
-      "type": "array",
-      "items":
-        {
-          "type": "object",
-          "properties":
-            { "id": { "type": "string" }, "name": { "type": "string" } },
-        },
+      "type": "object",
+      "properties":
+        { "name": { "type": "string" }, "id": { "type": "string" } },
     },
+  "action": { "type": "string" },
+  "data": { "type": "object", "properties": { "state": { "type": "string" } } },
 }
+
 ```
 
 ### Examples
