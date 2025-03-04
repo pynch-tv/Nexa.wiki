@@ -100,7 +100,9 @@ data:
   type: object
   properties:
     property:
-      type: string
+      oneOf:
+        - type: string
+        - type: integer
 ```
 
 ### Example
