@@ -56,6 +56,7 @@ Response: `200 OK`
 
 ### MultiPart Form
 
-```http
-Content-Type multipart/form-data
+#### Header
+```
+Content-Type = multipart/form-data
 ```
