@@ -11,6 +11,7 @@
 ***
 
 ### API Usage 🤝
+- [[General | apiGeneral]]
 - [[Landing Page | Landing Page]]
 - [[Server | Server]]
 - [[Output| Output]]
