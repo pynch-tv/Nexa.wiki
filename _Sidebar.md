@@ -12,7 +12,7 @@
 
 ### API Usage 🤝
 - [[General | General]]
-<br>
+---<br>
 - [[Landing Page | Landing Page]]
 - [[Server | Server]]
 - [[Output| Output]]
