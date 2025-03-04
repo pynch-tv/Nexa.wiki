@@ -95,7 +95,8 @@ topic:
       type: string
 action:
   type: string
-  enum: [change]
+  enum: 
+    - change
 data:
   type: object
   properties:
