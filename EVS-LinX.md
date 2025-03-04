@@ -13,7 +13,7 @@ This configuration is across all discovery machines on the network.
 #### Configuration file
 
 ##### Authentication
-Provide username and password in config.ini
+Provide username and password in config.ini if your XT network needs authentication.
 
 #### Allow and Deny list
 
