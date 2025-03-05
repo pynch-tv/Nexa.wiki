@@ -70,6 +70,7 @@ data:
 A singular object in Nexa includes `Server`, `Clip`, `Playlist`, `Output` and `Input`
 
 ### Schema
+
 ```yaml
 ---
 timeStamp:
@@ -122,3 +123,5 @@ data:
   }
 }
 ```
+
+https://github.com/pynch-tv/Nexa-API/blob/e0508463ebb388fb5f5de5b01cfa039f2a897f93/src/nexa-api.yaml#L2915
