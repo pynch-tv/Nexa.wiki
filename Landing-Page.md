@@ -67,17 +67,24 @@ So to get the URI of `servers`, search the list of returned URIs where `rel` equ
 ## API
 <img width="586" alt="Scherm­afbeelding 2024-12-02 om 08 43 17" src="https://github.com/user-attachments/assets/271ad395-73b1-4063-8a29-e26b16e6a5d0">
 
+> rel="service-desc"; type="application/json";
+
 `/openapi?f=json`
 
 Retrieves the API definition which describes the capabilities provided by that API. This resource can be used by developers to understand the API, by software clients to connect to the server, and by development tools to support the implementation of servers and clients.
 
 ## Conformance
+
+> rel="conformance"
+
 `/conformance?f=json`
 
 Provides a list declaring the modules that are implemented by the API. These modules are referred to as Conformance Classes. The list of Conformance Classes is key to understanding and using the Nexa API.
 
 ## Servers
 <img width="587" alt="Scherm­afbeelding 2024-12-02 om 08 45 01" src="https://github.com/user-attachments/assets/b00deb7b-4f62-4d77-8b15-be1297d8a1c7">
+
+> rel="data"
 
 `/servers?f=json`
 
