@@ -1,3 +1,12 @@
+## Overview
+
+### Format
+Consistent across the NexA API is how to request information in `json `or `html`
+
+* To request json : `f=json`
+* To request html : `f=html`
+
+
 ### Headers
 
 ```http
