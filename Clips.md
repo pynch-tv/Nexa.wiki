@@ -52,6 +52,9 @@ Response: `200 OK`
 
 ```
 
+### HTML response
+
+
 ## Uploading a (new) clip
 
 ### MultiPart Form
