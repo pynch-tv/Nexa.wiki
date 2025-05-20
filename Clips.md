@@ -64,6 +64,8 @@ Response: `200 OK`
 DELETE http://localhost:8080/v1/servers/A000000/clips
 ```
 
+> Careful: this can not be undone
+
 ## Uploading a (new) clip
 
 ### MultiPart Form
