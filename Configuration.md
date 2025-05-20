@@ -11,8 +11,8 @@ The Nexa configuration file ..
 |OS|Location
 |---|---
 |Windows|`C:\Users\<username>\AppData\Local\Pynch\Nexa\Config`
-|MacOS|`wefg`
-|Linux|`er`
+|MacOS|`<todo>`
+|Linux|`<todo>`
 
 
 #### Content
