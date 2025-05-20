@@ -8,7 +8,7 @@ Consistent across the NexA API is how to request information in `json `or `html`
 
 Example:
 
-get all outputs of a server in json:
+Get all outputs of a server in json:
 
 `{{base_url}}/servers/{{server}}/outputs?f=json`
 
