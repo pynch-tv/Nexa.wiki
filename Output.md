@@ -1,11 +1,11 @@
-Examples below uses sample server named `HAL9000`.
+Examples below uses sample server named `A000000`.
 HAL9000 has 3 outputs (`PGM1`, `PGM2`, `PGM3`) and 1 input (`REC1`)
 
 ## Get available Outputs for a given Server
 
 Request
 ```http
-GET http://localhost:8080/v1/servers/HAL9000/outputs
+GET http://localhost:8080/v1/servers/A000000/outputs
 ```
 
 Response: `200 OK`
@@ -31,13 +31,13 @@ Body:
           "rel": "self",
           "title": "This document",
           "type": "application/json",
-          "href": "http://localhost:8080/v1/servers/7c2e0d179228/outputs/PGM1?f=json"
+          "href": "http://localhost:8080/v1/servers/A000000/outputs/PGM1?f=json"
         },
         {
           "rel": "alternate",
           "title": "This document as HTML",
           "type": "text/html",
-          "href": "http://localhost:8080/v1/servers/7c2e0d179228/outputs/PGM1?f=html"
+          "href": "http://localhost:8080/v1/servers/A000000/outputs/PGM1?f=html"
         }
       ]
     }
@@ -49,7 +49,7 @@ Body:
 
 Request:
 ```http
-GET http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
+GET http://localhost:8080/v1/servers/A000000/outputs/PGM1
 ```
 
 Response: `200 OK`
@@ -72,14 +72,14 @@ Body:
 
 Request:
 ```http
-PATCH http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
+PATCH http://localhost:8080/v1/servers/A000000/outputs/PGM1
 ```
 
 Body:
 ```json
 {
   "clip": {
-    "id": "1.HyperDeck0006mp4",
+    "id": "00000A",
     "offset": {
       "seconds": 1
     },
@@ -104,7 +104,7 @@ No Body
 
 Request:
 ```http
-PATCH http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
+PATCH http://localhost:8080/v1/servers/A000000/outputs/PGM1
 ```
 
 Body:
@@ -122,7 +122,7 @@ No Body
 
 Request:
 ```http
-PATCH http://localhost:8080/v1/servers/HAL9000/outputs/PGM1
+PATCH http://localhost:8080/v1/servers/A000000/outputs/PGM1
 ```
 
 Body:
