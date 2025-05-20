@@ -63,3 +63,36 @@ GET http://localhost:8080/v1/servers/A000000/clips/000000A
 
 ### Binarcy file
 > deprecated
+
+## Query
+
+Example: return all clips with name A12
+
+``` 
+clips?q=Name eq "A12"
+```
+
+## Properties
+
+Limits the outputschema to the selected properties
+
+```
+clips?properties=id,name
+```
+
+```json
+{
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "clips": [
+    {
+      "id": "A000000",
+      "name": "A000000"
+    },
+    {
+      "id": "A000001",
+      "name": "A000001"
+    }
+  ]
+}
+```
