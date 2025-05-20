@@ -63,3 +63,67 @@ servers?properties=id,name
   ]
 }
 ```
+
+## Expand
+
+```
+servers?expand=outputs&properties=id,name
+```
+
+
+```json
+{
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "servers": [
+    {
+      "id": "A000000",
+      "name": "XT2",
+      "outputs": {
+        "PGM1": {
+          "id": "PGM1",
+          "name": "PGM1",
+          "state": "stopped",
+          "loop": "false",
+          "speed": 0,
+          "clip": null,
+          "elapsedTime": {
+            "timecode": "00:00:00:00"
+          },
+          "remainingTime": {
+            "timecode": "00:00:00:00"
+          },
+          "duration": {
+            "timecode": "00:00:00:00"
+          },
+          "userData": "",
+          "videoFormat": "1080i50",
+          "links": null
+        }
+      }
+    },
+    {
+      "id": "A000001",
+      "name": "XT3",
+      "outputs": {
+        "PGM1": {
+          "id": "PGM2",
+          "name": "PGM2",
+          "state": "Stop",
+          "loop": "false",
+          "speed": 100,
+          "clip": null,
+          "elapsedTime": {
+            "timecode": "00:00:13:09"
+          },
+          "remainingTime": null,
+          "duration": null,
+          "userData": "",
+          "videoFormat": "1080i50",
+          "links": null
+        }
+      }
+    }
+  ]
+}
+```
