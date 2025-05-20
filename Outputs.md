@@ -13,8 +13,8 @@ Response: `200 OK`
 Body:
 ```json
 {
-  "numberMatched": 1,
-  "numberReturned": 1,
+  "numberMatched": 3,
+  "numberReturned": 3,
   "outputs": [
     {
       "id": "PGM1",
@@ -39,8 +39,4 @@ Body:
           "type": "text/html",
           "href": "http://localhost:8080/v1/servers/A000000/outputs/PGM1?f=html"
         }
-      ]
-    }
-  ]
-}
 ```
