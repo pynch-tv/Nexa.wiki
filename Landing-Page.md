@@ -40,16 +40,7 @@ The body contains the service title and description (taken straight from the con
 
 ```http
 API-Version: 1.5.9052
-Link: <html>
-<body>
-<!--StartFragment-->
-<http://localhost:8080/v1?f=json>; rel="self"; type="application/json"; title="This document", <http://localhost:8080/v1?f=html>; rel="alternate"; type="text/html"; title="This document as HTML", <http://localhost:8080/v1/conformance>; rel="conformance"; type=""; title="Conformance classes implemented by this mediaServer", <http://localhost:8080/v1/openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json;version=3.0"; title="Definition of the API in OpenAPI 3.0", <http://localhost:8080/v1/openapi.yaml>; rel="service-desc"; type="application/vnd.oai.openapi;version=3.0"; title="Definition of the API in OpenAPI 3.0", <http://localhost:8080/v1/openapi?f=html>; rel="service-desc"; type="text/html"; title="Documentation of the API", <http://localhost:8080/v1/servers>; rel="collection"; type=""; title="Access the server collection", <http://localhost:8080/v1/events>; rel="events"; type="application/json"; title="Events emitted by all the AV servers", <http://localhost:8080/v1/providers>; rel="providers"; type="application/json"; title="Providers for the AV servers", <http://localhost:8080/v1/codelists>; rel="codelists"; type="application/json"; title="Codelists used in the data"
---
-
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+Link: <http://localhost:8080/v1?f=json>; rel="self"; type="application/json"; title="This document", <http://localhost:8080/v1?f=html>; rel="alternate"; type="text/html"; title="This document as HTML", <http://localhost:8080/v1/conformance>; rel="conformance"; type=""; title="Conformance classes implemented by this mediaServer", <http://localhost:8080/v1/openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json;version=3.0"; title="Definition of the API in OpenAPI 3.0", <http://localhost:8080/v1/openapi.yaml>; rel="service-desc"; type="application/vnd.oai.openapi;version=3.0"; title="Definition of the API in OpenAPI 3.0", <http://localhost:8080/v1/openapi?f=html>; rel="service-desc"; type="text/html"; title="Documentation of the API", <http://localhost:8080/v1/servers>; rel="collection"; type=""; title="Access the server collection", <http://localhost:8080/v1/events>; rel="events"; type="application/json"; title="Events emitted by all the AV servers", <http://localhost:8080/v1/providers>; rel="providers"; type="application/json"; title="Providers for the AV servers", <http://localhost:8080/v1/codelists>; rel="codelists"; type="application/json"; title="Codelists used in the data"
 Content-Type: application/json
 Content-Length: 119
 X-Powered-By: dotNetExpress
