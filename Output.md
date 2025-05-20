@@ -1,5 +1,5 @@
 Examples below uses sample server named `A000000`.
-HAL9000 has 3 outputs (`PGM1`, `PGM2`, `PGM3`) and 1 input (`REC1`)
+A000000 has 3 outputs (`PGM1`, `PGM2`, `PGM3`) and 1 input (`REC1`)
 
 ## Get available Outputs for a given Server
 
