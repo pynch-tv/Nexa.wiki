@@ -54,6 +54,9 @@ Response: `200 OK`
 
 ### HTML response
 
+![image](https://github.com/user-attachments/assets/00f01084-b6cd-4a0b-8929-3914c698ac97)
+
+> The HTML page allows for clips to be loaded on a Program, play/stop a clip and rewind!
 
 ## Uploading a (new) clip
 
