@@ -54,7 +54,7 @@ Response: `200 OK`
 
 ### HTML response
 
-![Screenshot 2025-05-20 131527](https://github.com/user-attachments/assets/a16324ee-ead6-4187-a0f0-54be8757b2f8)
+![Screenshot 2025-05-20 131527](https://github.com/user-attachments/assets/d0888248-0a2f-4796-954e-d231ad47059d)
 
 > The HTML page allows for clips to be loaded on a Program, play/stop a clip and rewind!
 
