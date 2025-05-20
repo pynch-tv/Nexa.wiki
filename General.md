@@ -6,6 +6,11 @@ Consistent across the NexA API is how to request information in `json `or `html`
 * To request json : `f=json`
 * To request html : `f=html`
 
+Example:
+
+get all outputs of a server in json:
+
+`{{base_url}}/servers/{{server}}/outputs?f=json`
 
 ### Headers
 
