@@ -16,6 +16,7 @@
 - [[Landing Page | Landing Page]]
 - [[Servers | Servers]]
 - [[Server | Server]]
+- [[Outputs| Outputs]]
 - [[Output| Output]]
 - [[Clips| Clips]]
 - [[Clip| Clip]]
