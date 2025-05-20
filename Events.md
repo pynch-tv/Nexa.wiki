@@ -28,7 +28,8 @@ Body:
       "href": "http://localhost:8080/v1/servers/A000000/subscribe"
     }
   ]
-}```
+}
+```
 
 The service exposes 2 types of events streams:
 * WebSocket
