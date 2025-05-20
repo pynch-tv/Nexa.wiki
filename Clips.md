@@ -58,6 +58,12 @@ Response: `200 OK`
 
 > The HTML page allows for clips to be loaded on a Program, play/stop a clip and rewind!
 
+## Delete all clips on the server
+
+```http
+DELETE http://localhost:8080/v1/servers/A000000/clips
+```
+
 ## Uploading a (new) clip
 
 ### MultiPart Form
