@@ -53,7 +53,6 @@ Response: `200 OK`
 ```
 
 ### HTML response
-
 ![image](https://github.com/user-attachments/assets/dc30d63d-bf75-4c52-b780-d1c4c289e280)
 
 > The HTML page allows for clips to be loaded on a Program, play/stop a clip and rewind!
