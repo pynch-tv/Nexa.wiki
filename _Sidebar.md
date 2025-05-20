@@ -18,6 +18,7 @@
 - [[Server | Server]]
 - [[Output| Output]]
 - [[Clips| Clips]]
+- [[Clip| Clip]]
 - [[Events | Events]]
 
 ***
