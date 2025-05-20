@@ -19,7 +19,7 @@ The body returns information about the server:
   "hardwareVersion": "20.06.35",
   "serial": "000000",
   "protocol": "LinX",
-  "host": "10.129.245.58",
+  "host": "192.168.0.1",
   "uptime": "PT0S",
   "image": "/img/EVS/XT-VIA.png",
   "clipCount": 185,
