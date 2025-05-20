@@ -1,3 +1,11 @@
+The Server path returns 2 parts
+1. Body
+1. Headers
+
+### Body
+
+The body returns information about the server:
+
 ```json
 {
   "isConnected": true,
@@ -22,3 +30,25 @@
   "properties": "{\"scanFolder\":\"\\\\\\\\127.0.0.1\\\\ScanFolder\\\\ToXT-A000000\"}"
 }
 ```
+
+### Headers
+
+```
+<http://localhost:8080/v1/servers/COM5?f=json>; rel="self"; title="This document"; type="application/json", 
+<http://localhost:8080/v1/servers/COM5?f=html>; rel="alternate"; title="This document as HTML"; type="text/html",
+<http://localhost:8080/v1/servers/COM5/clips>; rel="clips"; title="Clips on the server", 
+<http://localhost:8080/v1/servers/COM5/playlists>; rel="playlists"; title="Playlists on the server", 
+<http://localhost:8080/v1/servers/COM5/outputs>; rel="outputs"; title="Outputs of the server", 
+<http://localhost:8080/v1/servers/COM5/inputs>; rel="inputs"; title="Inputs of the server", 
+<http://localhost:8080/v1/servers/COM5/events>; rel="events"; type="application/json"; title="Events emitted by this server", <http://localhost:8080/v1/servers/COM5/schema>; rel="schema"; title="Schema of COM5"
+```
+
+## Clips, Playlists, Outputs and Inputs resources
+
+To access the `Clips`, `Playlists`, `Outputs `and `Inputs`, seek the corresponding `rel=`
+
+> Albeit the uri's to the resources are intuitive and used as literals / hardcoded in code, using the `rel=` reference allow implementation to change the path to the resource, without having to change the code of the client (or the need to hardcode).
+
+## Events
+
+To access a servers events, use the `rel=events`
