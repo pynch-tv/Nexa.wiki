@@ -13,6 +13,7 @@
 ### API Usage 🤝
 - [[General | General]]
 - [[Landing Page | Landing Page]]
+- [[Servers | Servers]]
 - [[Server | Server]]
 - [[Output| Output]]
 - [[Clips| Clips]]
