@@ -1,10 +1,8 @@
-## Get events exposed by Nexa
-
-> Currently all events emitted by the server are rolled up in this endpoint. Future release might make events available per server.
+## Get events exposed by a server
 
 **Request:**
 ```http
-GET http://127.0.0.1:8080/v1/events
+GET http://127.0.0.1:8080/v1/servers/A000000/events
 ```
 `No Body`
 
@@ -15,28 +13,22 @@ GET http://127.0.0.1:8080/v1/events
 Body:
 ```json
 {
+  "id": "A000000",
   "events": [
     {
-      "rel": "*",
+      "rel": "ws",
       "type": "application/json",
-      "title": "Nexa wide events using WebSocket",
-      "href": "ws://127.0.0.1:8080/v1/subscribe"
+      "title": "Nexa events using WebSocket",
+      "href": "ws://localhost:8080/v1/servers/A000000/subscribe"
     },
     {
-      "rel": "*",
+      "rel": "sse",
       "type": "text/event-stream",
-      "title": "Nexa wide events using Server-Sent Events",
-      "href": "http://127.0.0.1:8080/v1/subscribe"
-    },
-    {
-      "rel": "*",
-      "type": "text/html",
-      "title": "Html page with sse",
-      "href": "http://127.0.0.1:8080/v1/subscribe"
+      "title": "Nexa events using Server-Sent Events",
+      "href": "http://localhost:8080/v1/servers/A000000/subscribe"
     }
   ]
-}
-```
+}```
 
 The service exposes 2 types of events streams:
 * WebSocket
@@ -46,7 +38,8 @@ The service exposes 2 types of events streams:
 
 ### Server Sent Events
 
-Open a browser and point the url to `http://127.0.0.1:8080/v1/subscribe`
+Open a browser and point the url to `http://127.0.0.1:8080/v1/servers/A000000/subscribe`
+
 A webpage will open an all events will scroll by
 
 > Note: idle messages will not be visible in the webpage
