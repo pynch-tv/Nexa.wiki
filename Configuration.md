@@ -1,7 +1,5 @@
 ## Nexa Configuration
 
-The Nexa configuration file ..
-
 ### Nexa.ini
 
 #### Location
