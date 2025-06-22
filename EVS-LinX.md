@@ -1,6 +1,6 @@
 ## LinX
 
-Nexa connects to EVS XT's using the EVS LinX protocol.
+Nexa connects to EVS XT's using the EVS LinX protocol and **runs only on Windows x64**.
 
 ### Discovery
 The LinX protocol will discovery all available XT's on the network and Nexa will challenge the IP of the found machines against the Allow and Deny lists.
