@@ -33,7 +33,7 @@ Body:
 
 The service exposes 2 types of events streams:
 * WebSocket
-* Server Sent Events
+* Server-Sent-Events (SSE)
 
 ## Subscribe to Nexa events
 
